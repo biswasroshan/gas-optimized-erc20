@@ -1,0 +1,32 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Delete Frontend",
+			"type": "shell",
+			"command": "rmdir /s /q frontend",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": ""
+		},
+		{
+			"label": "Delete Frontend",
+			"type": "shell",
+			"command": "Remove-Item -Recurse -Force frontend",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": ""
+		},
+		{
+			"label": "Remove Frontend",
+			"type": "shell",
+			"command": "Remove-Item -Recurse -Force frontend",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": ""
+		}
+	]
+}
